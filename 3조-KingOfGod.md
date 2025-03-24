@@ -8,3 +8,4 @@ Welcome to the 3kingOfGod wiki!
 [[한성태]](https://github.com/aksrud/3kingOfGod/wiki/%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98(202510082%ED%95%9C%EC%84%B1%ED%83%9C))
 
 # 3 주차
+[3주차 강의]()
