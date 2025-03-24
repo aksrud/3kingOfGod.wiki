@@ -1,7 +1,7 @@
 Welcome to the 3kingOfGod wiki!
-# 1 주차
+# 1 주차 (깃허브 정리)
 
-# 2 주차
+# 2 주차 (진법 변환)
 ## 진법 변환 과제
 [[이경훈]](https://github.com/aksrud/3kingOfGod/wiki/%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98-(2%EC%A7%84%EB%B2%95--%E2%80%90--16%EC%A7%84%EB%B2%95-%EC%A0%84%ED%99%98-%7C%7C-2%EC%A7%84%EB%B2%95--%E2%80%90--10%EC%A7%84%EB%B2%95-%EC%A0%84%ED%99%98)-%EC%9D%B4%EA%B2%BD%ED%9B%88%E2%80%90202510043)
 
