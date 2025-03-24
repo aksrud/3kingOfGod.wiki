@@ -1,5 +1,6 @@
 Welcome to the 3kingOfGod wiki!
 # 1 주차 (깃허브 정리)
+[1주차 강의]()
 
 # 2 주차 (진법 변환)
 ## 진법 변환 과제
