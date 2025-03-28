@@ -1,4 +1,5 @@
 Welcome to the 3kingOfGod wiki!
+
 # 1 주차 (깃허브 정리)
 [[1주차 강의 정리(이경훈)]]
 
