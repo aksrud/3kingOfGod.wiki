@@ -32,7 +32,7 @@ Welcome to the 3kingOfGod wiki!
 ### (인터프리터 컴파일러 차이)
 [[이경훈]](https://github.com/aksrud/3kingOfGod/wiki/%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%EC%99%80-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC(202510043-%EC%9D%B4%EA%B2%BD%ED%9B%88))
 
-[[한성태]]()
+[[한성태]](https://github.com/aksrud/3kingOfGod/wiki/%EC%9D%B8%ED%84%B0%ED%94%84%EB%A6%AC%ED%84%B0%EC%99%80-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC(%ED%95%9C%EC%84%B1%ED%83%9C))
 ### (사용자 정의 함수 10개 만들기)
 [[이경훈]](https://github.com/aksrud/3kingOfGod/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EC%9D%98-%ED%95%A8%EC%88%98-10%EA%B0%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0(%EC%9D%B4%EA%B2%BD%ED%9B%88))
 
